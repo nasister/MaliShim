@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "malishimgs",
+  "version": "0.3.0",
+  "name": "MaliShim GS",
+  "description": "Splits heavy geometry shader passes into multiple primary command buffers to avoid Mali-G925 driver faults.",
+  "authors": ["nasister"],
+  "license": "Unlicense",
+  "environment": "client",
+  "mixins": ["malishimgs.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "iris": ">=1.12.4",
+    "minecraft": "26.4.x"
+  }
+}

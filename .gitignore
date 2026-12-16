@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.apk
+*.so
+*.dex
+
+# Keys / local files
+*.jks
+*.keystore
+*.pepk
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+__pycache__/
