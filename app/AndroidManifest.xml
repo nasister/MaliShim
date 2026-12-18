@@ -30,7 +30,7 @@
             android:value="true" />
         <meta-data
             android:name="driver"
-            android:value="MaliShim 1.0" />
+            android:value="MaliShim" />
         <meta-data
             android:name="driver_lib"
             android:value="libmalishim.so" />

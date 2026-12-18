@@ -1,6 +1,6 @@
 param(
     [string]$SdkPath = "",
-    [string]$OutputName = "MaliShim_plugin_1.0.apk"
+    [string]$OutputName = "MaliShim_plugin.apk"
 )
 
 $ErrorActionPreference = "Stop"

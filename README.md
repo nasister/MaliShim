@@ -44,9 +44,9 @@ pwsh -File build.ps1
 
 依赖 Android SDK（platforms / build-tools / ndk）和 JDK。SDK 默认取 `%LOCALAPPDATA%\Android\Sdk`，可用 `-SdkPath` 指定。
 
-产物：`build/MaliShim_plugin_1.0.apk`
+产物：`build/MaliShim_plugin.apk`
 
 - 包名 `com.malishim`，versionCode `10000`，versionName `1.0`
-- meta-data：`fclPlugin=true`、`driver=MaliShim 1.0`、`driver_lib=libmalishim.so`、`driver_gpu=mali`
+- meta-data：`fclPlugin=true`、`driver=MaliShim`、`driver_lib=libmalishim.so`、`driver_gpu=mali`
 - 原生库：`lib/arm64-v8a/libmalishim.so`、`lib/arm64-v8a/libmalishim_vkprobe.so`
 - 签名 keystore：`%USERPROFILE%\.malishim\malishim.jks`
